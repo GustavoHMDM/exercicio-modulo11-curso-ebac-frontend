@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px;
+    background-color: rgb(0, 100, 1000);
+    color: #fff;
+}
+
+header li {
+    display: inline;
+    list-style: none;
+    padding-right: 8px;
+}
+
+header li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.titulo-mobile {
+    display: none;
+}
+
+.container {
+    background-color: #fcf5f5;
+}
+
+.sobre-a-loja {
+    display: flex;
+    justify-content: center;
+    padding-top: 32px;
+    padding-bottom: 64px;
+}
+
+.sobre-a-loja img {
+    width: 360px;
+    height: 360px;
+}
+
+.sobre-a-loja h2 {
+    color: rgb(0, 100, 1000);
+    margin: 0px 0px 16px 32px;
+}
+
+.sobre-a-loja span {
+    height: 2px;
+    width: 720px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 32px 32px;
+}
+
+.texto p {
+    max-width: 600px;
+    padding-left: 32px;
+}
+
+.produtos h2 {
+    color: rgb(0, 100, 1000);
+    margin: 0px 0px 20px 390px;
+}
+
+.produtos span {
+    height: 2px;
+    width: 1120px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 40px 390px;
+}
+
+.itens {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: center;
+}
+
+.itens li {
+    margin-right: 15px;
+}
+
+.itens img {
+    width: 260px;
+    margin: 0px 5px 20px 0px;
+}
+
+.itens h3 {
+    font-size: 16px;
+    padding-bottom: 12px;
+}
+
+.itens p {
+    max-width: 200px;
+    font-size: 12px;
+    padding-bottom: 12px;
+}
+
+.itens button {
+    width: 100%;
+    padding: 8px 0;
+    margin-bottom: 40px;
+    border: none;
+    background-color: rgb(0, 100, 1000) ;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px;
+    background-color: rgb(0, 100, 1000);
+    color: #fff;
+}
+
+header li {
+    display: inline;
+    list-style: none;
+    padding-right: 8px;
+}
+
+header li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.titulo-mobile {
+    display: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fcf5f5;
+}
+
+.sobre-a-loja  {
+    display: block;
+    padding: 40px 0;
+}
+
+.sobre-a-loja img {
+    width: 580px;
+    height: 580px; 
+    margin-left: 10%;
+}
+
+.sobre-a-loja h2 {
+    color: rgb(0, 100, 1000);
+    margin: 30px 0px 20px 80px;
+}
+
+.sobre-a-loja span {
+    height: 2px;
+    width: 580px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 40px 80px;
+}
+
+.texto p {
+    max-width: 580px;
+    margin: 0px 0px 40px 48px;
+}
+
+.produtos h2 {
+    color: rgb(0, 100, 1000);
+    margin: 0px 0px 20px 80px;
+}
+
+.produtos span {
+    height: 2px;
+    width: 580px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 40px 80px;
+}
+
+.itens li {
+    max-width: 40%;
+    float: left;
+    list-style: none;
+    margin-right: 20px;
+    display: block;
+}
+
+.clear{
+    clear: both;
+}
+
+.itens img {
+    width: 280px;
+    height: 280px;
+}
+
+.itens h3 {
+    font-size: 16px;
+    margin: 0px 20px 12px 0px;
+}
+
+.itens p {
+    font-size: 12px;
+    margin: 0px 20px 12px 0px;
+}
+
+.itens button {
+    width: 270px;
+    padding: 4px 0;
+    margin-bottom: 40px;
+    border: none;
+    background-color: rgb(0, 100, 1000) ;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+}
+
+@media screen and (max-width: 640px) {
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px;
+    background-color: rgb(0, 100, 1000);
+    color: #fff;
+}
+
+header li {
+    display: block;
+    list-style: none;
+    padding-right: 8px;
+}
+
+header li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.titulo {
+    display: none;
+}
+
+.titulo-mobile {
+    display: block;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fcf5f5;
+}
+
+.sobre-a-loja  {
+    display: block;
+    padding: 40px 0;
+}
+
+.sobre-a-loja img {
+    width: 500px;
+    height: 500px; 
+    margin-left: 10%;
+}
+
+.sobre-a-loja h2 {
+    color: rgb(0, 100, 1000);
+    margin: 30px 0px 20px 60px;
+}
+
+.sobre-a-loja span {
+    height: 2px;
+    width: 500px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 40px 60px;
+}
+
+.texto p {
+    max-width: 580px;
+    margin: 0px 0px 40px 28px;
+}
+
+.produtos h2 {
+    color: rgb(0, 100, 1000);
+    margin: 0px 0px 20px 60px;
+}
+
+.produtos span {
+    height: 2px;
+    width: 500px;
+    background-color: rgb(0, 100, 1000) ;
+    display: block;
+    margin: 0px 0px 60px 60px;
+}
+
+.itens li {
+    display: block;
+}
+
+
+.itens img {
+    width: 500px;
+    height: 500px;
+    margin-left: 12px;
+}
+
+.itens h3 {
+    font-size: 34px;
+    margin: 0px 20px 12px 12px;
+}
+
+.itens p {
+    max-width: 380px;
+    font-size: 16px;
+    margin: 0px 20px 12px 12px;
+}
+
+.itens button {
+    width: 500px;
+    padding: 16px 0;
+    margin-bottom: 40px;
+    margin-left: 12px;
+    border: none;
+    background-color: rgb(0, 100, 1000) ;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+}
